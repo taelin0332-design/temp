@@ -9,6 +9,7 @@ folium.Marker(
     icon=folium.Icon(color="black", icon="fa-solid fa-bus", prefix="fa-solid")
 ).add_to(m)
 
+print("hello")
 # 원형 마커
 folium.CircleMarker(
   [37.61020411781574, 126.9133136519163],
